@@ -1,5 +1,5 @@
 # QC Callsign Notes for Ham2K PoLo
-# Generated: 2027-01-02 19:13:17 UTC
+# Generated: 2027-01-02 20:13:30 UTC
 # Do not edit manually - this file is auto-generated
 
 AA0YY ⚓ MARK B QC #86
@@ -244,6 +244,7 @@ WK2G ⚓ QC #247
 WN7JT ⚓ Gabriel E QC #2
 WP4TZ ⚓ Manuel A QC #172
 WU7F ⚓ MARK M QC #136
+WY7EE ⚓ QC #248
 WZ2J ⚓ Vinicio E QC #128
 XE1AY ⚓ Ismael QC #91
 YO3ARG ⚓ Petre QC #176
